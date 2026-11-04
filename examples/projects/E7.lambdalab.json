@@ -1,0 +1,30 @@
+{
+ "format": "lambdalab-project",
+ "version": "1.0.0",
+ "state": {
+  "template": "phase",
+  "element": "dielectric",
+  "values": {
+   "phi": 360.0,
+   "ilmax": 3.0,
+   "nel": null,
+   "fom": null,
+   "ttd": null,
+   "fh": null,
+   "emin": 2.5,
+   "emax": 3.289473684210526,
+   "tand": 0.0143
+  },
+  "f": 20000000000.0,
+  "z0": 50.0,
+  "dlam": 5.0,
+  "fband": [
+   100000000.0,
+   100000000000.0
+  ],
+  "table": null,
+  "monotone": false,
+  "example": "E7"
+ },
+ "sources": {}
+}

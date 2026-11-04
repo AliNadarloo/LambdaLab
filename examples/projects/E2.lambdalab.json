@@ -1,0 +1,29 @@
+{
+ "format": "lambdalab-project",
+ "version": "1.0.0",
+ "state": {
+  "template": "cell",
+  "element": "cellmodel",
+  "values": {
+   "phi": null,
+   "tmin": null,
+   "line2": null,
+   "l1": 2.5e-09,
+   "l2": 7e-10,
+   "rs": 2.5,
+   "cmin": 4.7e-13,
+   "cmax": 2.35e-12
+  },
+  "f": 2400000000.0,
+  "z0": 377.0,
+  "dlam": 5.0,
+  "fband": [
+   100000000.0,
+   100000000000.0
+  ],
+  "table": null,
+  "monotone": false,
+  "example": "E2"
+ },
+ "sources": {}
+}

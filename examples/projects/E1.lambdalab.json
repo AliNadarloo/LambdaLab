@@ -1,0 +1,31 @@
+{
+ "format": "lambdalab-project",
+ "version": "1.0.0",
+ "state": {
+  "template": "phase",
+  "element": "varactor",
+  "values": {
+   "phi": 385.0,
+   "ilmax": 1.56,
+   "nel": 6,
+   "fom": 246.8,
+   "ttd": null,
+   "fh": null,
+   "rs": 1.0,
+   "cmin": 4.5e-13,
+   "cmax": 2.72e-12,
+   "rp": null
+  },
+  "f": 2000000000.0,
+  "z0": 50.0,
+  "dlam": 10.0,
+  "fband": [
+   100000000.0,
+   100000000000.0
+  ],
+  "table": null,
+  "monotone": false,
+  "example": "E1"
+ },
+ "sources": {}
+}

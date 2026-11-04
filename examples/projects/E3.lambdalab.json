@@ -1,0 +1,27 @@
+{
+ "format": "lambdalab-project",
+ "version": "1.0.0",
+ "state": {
+  "template": "bit",
+  "element": "twostate",
+  "values": {
+   "dphi": 180.0,
+   "il": null,
+   "r1": 3.66,
+   "x1": -49.891831690249326,
+   "r2": 2.65,
+   "x2": -101.63150899865603
+  },
+  "f": 5800000000.0,
+  "z0": 50.0,
+  "dlam": 5.0,
+  "fband": [
+   100000000.0,
+   100000000000.0
+  ],
+  "table": null,
+  "monotone": false,
+  "example": "E3"
+ },
+ "sources": {}
+}

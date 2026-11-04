@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Λ-Lab, please cite the paper it implements (preferred citation below)."
+title: "Λ-Lab: design tool for passive reconfigurable microwave devices"
+version: 1.0.0
+license: MIT
+type: software
+authors:
+  - family-names: Nadarloo
+    given-names: Ali
+preferred-citation:
+  type: article
+  title: "A Design Rule for Passive Reconfigurable Microwave Devices"
+  authors:
+    - family-names: Nadarloo
+      given-names: Ali
+    - family-names: Hajiahmadi
+      given-names: Mohammad Javad
+    - family-names: Soleimani
+      given-names: Mohammad

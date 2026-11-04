@@ -1,0 +1,26 @@
+{
+ "format": "lambdalab-project",
+ "version": "1.0.0",
+ "state": {
+  "template": "bit",
+  "element": "switch",
+  "values": {
+   "dphi": 180.0,
+   "il": null,
+   "ron": 0.8,
+   "roff": 10.0,
+   "coff": 2.02e-13
+  },
+  "f": 2300000000.0,
+  "z0": 50.0,
+  "dlam": 5.0,
+  "fband": [
+   100000000.0,
+   100000000000.0
+  ],
+  "table": null,
+  "monotone": false,
+  "example": "E4"
+ },
+ "sources": {}
+}

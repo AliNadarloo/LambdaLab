@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+packaging/run_lambdalab.py
+docs/tutorial_comparison/
+docs/screenshots/_sweep/
+build_log.txt
+dist/selftest_exe.txt
+docs/PLAN.md
+docs/DISCREPANCIES.md

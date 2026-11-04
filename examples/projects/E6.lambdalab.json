@@ -1,0 +1,32 @@
+{
+ "format": "lambdalab-project",
+ "version": "1.0.0",
+ "state": {
+  "template": "tuner",
+  "element": null,
+  "values": {
+   "vswr": 10.0,
+   "ml": 0.1,
+   "m": null,
+   "lam1": null,
+   "lam2": null,
+   "ra": 50.0,
+   "xa": 0.0,
+   "lamr": 1.5,
+   "rl": 20.0,
+   "xl": 15.0,
+   "reachmode": 0
+  },
+  "f": 1000000000.0,
+  "z0": 50.0,
+  "dlam": 1.0,
+  "fband": [
+   100000000.0,
+   100000000000.0
+  ],
+  "table": null,
+  "monotone": false,
+  "example": "E6"
+ },
+ "sources": {}
+}

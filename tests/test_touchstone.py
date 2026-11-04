@@ -243,7 +243,7 @@ def test_bias_parsing_and_csv(tmp_path):
         for k, z in enumerate(zs):
             g = geo.z_to_gamma(z, 50.0)
             for f, gg in zip(F, g):
-                fh.write(f"{k},{f},{gg.real!r},{gg.imag!r}\n")
+                fh.write(f"{k},{float(f)!r},{float(gg.real)!r},{float(gg.imag)!r}\n")
     swp = ts.read_states_csv(csvp)
     assert swp.state_distance(0, 4, 2) == pytest.approx(float(geo.distance(geo.z_to_gamma(zs[0][2], 50), geo.z_to_gamma(zs[4][2], 50))), rel=1e-12)
 

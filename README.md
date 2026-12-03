@@ -143,7 +143,7 @@ If you use the app in your work, please cite the paper (see [CITATION.cff](CITAT
 
 > "A Design Rule for Passive Reconfigurable Microwave Devices"
 > Ali Nadarloo, Mohammad Javad Hajiahmadi, and Mohammad Soleimani.
-
+> arXiv:2611.06279 [physics.optics] (2026).
 ## License
 
 MIT — see [LICENSE](LICENSE). Third-party components and their licenses are listed in
